@@ -1,0 +1,24 @@
+package placement;
+import java.util.*;
+public class positive_negative {
+
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		if(n>0) {
+			System.out.println("Positive");
+		}
+		else if(n<0) {
+			System.out.println("Negative");
+		}
+		else {
+			System.out.println("Zero");
+		}
+		
+		
+		
+		String result=(n>0)?"positive":(n<0)?"negative":"Zero";
+		System.out.println(result);
+	}
+
+}

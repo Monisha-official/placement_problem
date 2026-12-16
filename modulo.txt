@@ -1,0 +1,21 @@
+package digitalextractionprogram;
+
+import java.util.*;
+
+public class modulo {
+    public static void main(String[] args) {
+
+        int n = 123456;
+        int count = 0;
+
+        while (n > 0) {
+            count++;
+            int digit = n % 10;
+            System.out.print(digit + " ");
+            n = n / 10;
+        }
+
+        System.out.println();
+        System.out.println(count);
+    }
+}

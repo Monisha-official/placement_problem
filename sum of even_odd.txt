@@ -1,0 +1,28 @@
+package digitalextractionprogram;
+import java.util.*;
+public class sumofeven_odd {
+	public static void main(String[]args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int even=0;
+		int odd=0;
+		System.out.println("Even numbers :");
+		for(int i=1;i<=n;i++) {
+			if(i%2==0) {
+				System.out.print(i+" ");
+			}
+			even+=i;
+		}
+		System.out.println("odd numbers :");
+		
+		for(int j=1;j<=n;j++) {
+			if(j%2!=0) {
+				System.out.println(j+" ");
+			}
+			odd+=j;
+		}
+		System.out.println("sum of even: "+even);
+		System.out.println("sum of odd : "+odd);
+		
+	}
+}

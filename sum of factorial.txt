@@ -1,0 +1,25 @@
+package digitalextractionprogram;
+import java.util.*;
+public class sumof_factorial {
+
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter the input count");
+		int n=sc.nextInt();
+		int factorial=1;
+		int sum=0;
+		System.out.println("Enter input numbers");
+		for(int i=1;i<=n;i++) {
+			int a=sc.nextInt();
+			
+			for(int j=1;j<=a;j++) {
+				factorial*=j;
+				
+			}
+			sum+=factorial;
+		}
+		System.out.println("sum of factorial is : ");
+		System.out.println(sum);
+	}
+
+}

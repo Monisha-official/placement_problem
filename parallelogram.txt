@@ -1,0 +1,22 @@
+package pattern;
+
+import java.util.Scanner;
+
+public class parallelogram {
+
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int row=sc.nextInt();
+		int colu=sc.nextInt();
+		for(int i=1;i<=row;i++) {
+			for(int j=1;j<i;j++) {
+				System.out.print(" ");
+			}
+			for(int k=1;k<=colu;k++) {
+				System.out.print("*");
+			}
+			System.out.println();
+		}
+	}
+
+}

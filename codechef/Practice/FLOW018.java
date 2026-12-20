@@ -1,9 +1,9 @@
-// Problem: Welcome to the CodeChef AI Tutor
+// Problem: FLOW018
 // Platform: codechef
-// Language: Java
+// Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/FLOW018
-// Solved on: 2026-12-20T12:00:35.936Z
+// Solved on: 2026-12-20T12:57:34.018Z
 
 import java.util.*;
 import java.lang.*;

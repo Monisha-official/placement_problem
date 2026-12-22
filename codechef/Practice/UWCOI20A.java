@@ -1,9 +1,9 @@
-// Problem: find maximum in an array
+// Problem: Welcome to the CodeChef AI Tutor
 // Platform: codechef
 // Language: Java
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/arrays/ARRAYS/problems/UWCOI20A
-// Solved on: 2026-12-20T15:19:14.151Z
+// Solved on: 2026-12-22T16:21:48.508Z
 
 import java.util.*;
 import java.lang.*;
@@ -33,3 +33,4 @@ class Codechef
 
 	}
 }
+

@@ -1,9 +1,9 @@
-// Problem: FLOW004
+// Problem: Welcome to the CodeChef AI Tutor
 // Platform: codechef
-// Language: Java​
+// Language: Java
 // Verdict: Accepted
-// URL: https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/FLOW004?tab=statement
-// Solved on: 2026-12-22T15:51:36.107Z
+// URL: https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/FLOW004
+// Solved on: 2026-12-22T16:20:52.790Z
 
 import java.util.*;
 import java.lang.*;

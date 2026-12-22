@@ -3,7 +3,7 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/FLOW004?tab=statement
-// Solved on: 2026-12-22T15:51:19.442Z
+// Solved on: 2026-12-22T15:51:36.107Z
 
 import java.util.*;
 import java.lang.*;

@@ -1,9 +1,9 @@
-// Problem: PRACTICEPERF
+// Problem: Welcome to the CodeChef AI Tutor
 // Platform: codechef
-// Language: Java​
+// Language: Java
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/PRACTICEPERF
-// Solved on: 2026-12-22T16:00:55.496Z
+// Solved on: 2026-12-22T16:20:05.697Z
 
 import java.util.*;
 import java.lang.*;

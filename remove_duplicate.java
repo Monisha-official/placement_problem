@@ -1,23 +1,19 @@
-package arrayproblem;
-import java.util.LinkedHashSet;
-import java.util.Scanner;
-import java.util.Set;
+package string;
+
 public class remove_duplicate {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int n = sc.nextInt();
-        int[] arr = new int[n];
-        for (int i = 0; i < n; i++) arr[i] = sc.nextInt();
 
-        Set<Integer> unique = new LinkedHashSet<>();
-        for (int num : arr) {
-            unique.add(num);
-        }
+	public static void main(String[] args) {
+		String s="Programming";
+		String result="";
+		for(int i=0;i<s.length();i++) {
+			char ch=s.charAt(i);
+			if(result.indexOf(ch)==-1) {//-1=>not found(nothing same element)
+				result=result+ch;
+			}
+		}
+		System.out.println(result);
+	}
 
-        System.out.print("Array without duplicates: ");
-        for (int num : unique) {
-            System.out.print(num + " ");
-        }
-        sc.close();
-    }
 }
+//• indexOf(ch) searches result for the character ch. If ch is not in result yet, it returns -1.
+//• If ch is already inside result, it returns its index (0 or higher), so the if block skips it.

@@ -1,9 +1,9 @@
-// Problem: VALIDANAGRAM
+// Problem: Welcome to the CodeChef AI Tutor
 // Platform: codechef
-// Language: Java​
+// Language: Java
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/strings/STRINGS/problems/VALIDANAGRAM?tab=statement
-// Solved on: 2026-12-24T03:48:50.906Z
+// Solved on: 2026-12-24T03:50:33.313Z
 
 public static boolean isAnagram(String s, String t) {
     if(s.length()!=t.length()){

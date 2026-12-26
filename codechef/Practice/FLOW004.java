@@ -1,9 +1,9 @@
-// Problem: Welcome to the CodeChef AI Tutor
+// Problem: FLOW004
 // Platform: codechef
-// Language: Java
+// Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/FLOW004
-// Solved on: 2026-12-22T16:20:52.790Z
+// Solved on: 2026-12-26T05:14:43.051Z
 
 import java.util.*;
 import java.lang.*;
@@ -15,16 +15,16 @@ class Codechef
 	{
 		Scanner sc=new Scanner(System.in);
 		int t=sc.nextInt();
-		for(int i=0;i<t;i++){
+		while(t-->0){
+		    
 		    int n=sc.nextInt();
 		    int last=n%10;
-		    int first=n;
-		    while(first>=10){
-		        first=first/10;
-		        
-		    }
-		    System.out.println(first+last);
+		   
+		    while(n>=10){
+		        n=n/10;
+	      	}
+	      	int first=n;
+		System.out.println(first+last);
 		}
-
 	}
 }
